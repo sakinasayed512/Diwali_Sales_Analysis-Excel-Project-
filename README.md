@@ -22,6 +22,12 @@ The goal of this project was to analyze Diwali sales data to identify key custom
 * **Demographics:** Women aged **26-35** are the largest consumer segment.
 * **Geography:** Uttar Pradesh and Maharashtra are the top-contributing states.
 
+## Raw and Cleaned Data
+<img width="1919" height="841" alt="Screenshot 2026-05-04 143124" src="https://github.com/user-attachments/assets/d49e81b3-d182-459c-b0b9-68bdc2a2d2a2" />
+<img width="1907" height="838" alt="Screenshot 2026-05-04 143056" src="https://github.com/user-attachments/assets/a67dc942-2a28-490c-a8c1-7857f05b0e2d" />
+
+
+
 ##Visuals
 <img width="1337" height="739" alt="Screenshot 2026-05-02 192721" src="https://github.com/user-attachments/assets/95860511-e042-46b7-8cf7-2374f8d4e817" />
 <img width="1523" height="670" alt="Screenshot 2026-05-02 192651" src="https://github.com/user-attachments/assets/67714ec8-4275-4e39-a2ba-d5c190c7f0a2" />
